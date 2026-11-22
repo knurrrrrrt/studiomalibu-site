@@ -34,7 +34,7 @@
 
   <article class="doc">
     <h1>Malibu Live: Privacy Policy</h1>
-    <p class="meta">Mac App Store version · Last updated: 21 November 2026</p>
+    <p class="meta">Mac App Store version · Last updated: 22 November 2026</p>
     <p>This page describes what the Mac App Store version of Malibu Live stores about you on the Malibu server, why, for how long, and how you delete it. Malibu Live is made by Studio Malibu / Knut Hake, Berlin.</p>
 
     <h2>The short version</h2>
@@ -65,21 +65,23 @@
     <ul>
       <li><strong>Directly between the devices</strong> (peer to peer, with the open-source iroh software), whenever possible. For a direct connection the devices exchange their network addresses, so the other participants' devices learn your IP address.</li>
       <li><strong>Through a relay</strong> when no direct path exists. Malibu Live then uses the public relay servers of n0, the makers of iroh, a third party. A relay forwards the encrypted connection and sees the IP addresses of both devices, not the picture or sound.</li>
-      <li><strong>Through a streaming server</strong> (the open-source LiveKit software and WebRTC): every session is also connected there, as the fallback for picture and sound and for the session's own control messages.</li>
+      <li><strong>Through a streaming server</strong> (the open-source LiveKit software and WebRTC, operated by us on our own server, not by a third party): every session is also connected there, as the fallback for picture and sound and for the session's own control messages.</li>
     </ul>
     <p>All of these connections are encrypted in transit.</p>
 
     <h2>How long it is kept</h2>
     <ul>
-      <li>Your account, this Mac's name and connection reports: until you delete the account.</li>
+      <li>Your account and this Mac's name: until you delete the account.</li>
+      <li>Connection reports: until you delete the account, and in any case deleted automatically after 90 days.</li>
       <li>Stream codes: 30 days after their last use.</li>
       <li>Live session records: 30 minutes after their last refresh at the latest.</li>
-      <li>Server request logs: 5 days.</li>
+      <li>Server request logs (including IP addresses): 5 days.</li>
+      <li>Offsite backup copies of the server data: deleted after 90 days.</li>
     </ul>
 
     <h2>Deleting your account and data</h2>
     <p>In Malibu Live open the menu bar icon, then the footer menu (···), then <strong>Privacy…</strong>, then <strong>Delete Account…</strong>. This deletes your account and its data on the Malibu server in one step: the account itself, this Mac's name, your stream codes, your connection reports and any live session records. Your streams then get new codes and the old codes stop working. This cannot be undone. Deleting is not possible while a stream is being sent or watched.</p>
-    <p>What remains: server logs are not edited; their entries disappear when the logs roll over (request logs after 5 days). Copies in the server's backups disappear when those backups are replaced.</p>
+    <p>What remains: server log lines are not edited; they disappear when the logs roll over (request logs after 5 days), and the server's logs are not kept longer than necessary for operation. Copies in the server's offsite backups remain until those backups are deleted, which happens after 90 days.</p>
     <p>If you can no longer reach the account from the app, or an earlier account may still be on the server, write to the contact address below and we will delete it on request.</p>
 
     <h2>Third parties</h2>
