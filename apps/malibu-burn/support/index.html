@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malibu Burn · Support</title>
+<link rel="icon" type="image/png" href="/apps/malibu-burn/icon.png">
+<meta name="description" content="Help for the Mac App Store version of Malibu Burn: requirements, plug-in setup, common problems and how to contact us.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/_shared/app-page.css">
+<style>
+:root{--accent:#FF453A;--accent-ink:#1c0503}
+.doc{max-width:72ch;overflow-wrap:anywhere;padding-block:24px 80px}
+.doc h1{font-size:clamp(2rem,3.4vw,2.6rem);margin:0 0 12px}
+.doc h2{font-size:1.35rem;margin:40px 0 10px;padding-top:26px;border-top:1px solid var(--line)}
+.doc p,.doc li{color:#C9CCD3;font-size:15.5px}
+.doc li+li{margin-top:6px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.doc .meta{font:400 12px var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/nav.js" defer></script>
+<div class="wrap">
+  <div class="pagebar">
+    <div class="pagebar-left">
+      <a class="back" href="/apps/malibu-burn/">← Malibu Burn</a>
+      <div class="brand"><img src="/apps/malibu-burn/icon.png" alt="">Malibu Burn <span style="color:var(--dim);font-weight:500">Support</span></div>
+    </div>
+  </div>
+
+  <article class="doc">
+    <h1>Malibu Burn: Support</h1>
+    <p>Help for Malibu Burn, which burns clip metadata such as timecode, clip name and reel into the Final Cut Pro viewer and your exports.</p>
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:knuthake@me.com">knuthake@me.com</a>. The more you tell us, the faster we can help: the app version (in the app's About window), your macOS version, what you did and what happened instead. A screenshot helps.</p>
+    <h2>Requirements</h2>
+    <ul>
+      <li>macOS 14 or later.</li>
+      <li>Final Cut Pro.</li>
+    </ul>
+    <h2>Getting started</h2>
+    <ul>
+      <li>Open Malibu Burn and choose "Install Final Cut Pro Plugin…" in Settings. Pick your Motion Templates folder once.</li>
+      <li>Restart Final Cut Pro, then add the MalibuBurn effect to an adjustment layer above your timeline.</li>
+      <li>In Malibu Burn choose "Add Library…" and pick the .fcpbundle, or use "Detect from Final Cut Pro" while the library is open. Select a timeline in the sidebar.</li>
+      <li>Choose what is shown and where in the app. Changes reach Final Cut Pro within a moment; there is nothing to export or save.</li>
+    </ul>
+    <h2>If something does not work</h2>
+    <ul>
+      <li><strong>The effect does not appear in Final Cut Pro.</strong> Run "Install Final Cut Pro Plugin…" again, make sure you picked your Motion Templates folder, and restart Final Cut Pro.</li>
+      <li><strong>Detect from Final Cut Pro finds nothing.</strong> Final Cut Pro must be running with the library open. The first time, macOS asks whether Malibu Burn may control Final Cut Pro; allow it.</li>
+      <li><strong>Nothing is burned in for a timeline.</strong> A timeline frame rate that Malibu Burn does not support gets nothing burned in; the viewer names the rate.</li>
+      <li><strong>Send us a message from the app.</strong> Choose Send Feedback… in the app. Pressing Send transmits your text and a diagnostic report (see the privacy policy for the details).</li>
+    </ul>
+    <h2>More</h2>
+    <ul>
+      <li><a href="/apps/malibu-burn/">Malibu Burn product page</a></li>
+      <li><a href="/apps/malibu-burn/privacy/">Privacy policy</a></li>
+      <li><a href="https://knuthake.de/impressum">Legal notice</a></li>
+    </ul>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <span>Malibu Burn · A Studio Malibu Berlin product</span>
+      <span><a href="https://knuthake.de/impressum">Legal Notice</a><a href="https://knuthake.de/datenschutz">Privacy Policy</a></span>
+    </div>
+    <p class="legal">© 2026 Studio Malibu / Knut Hake.</p>
+  </footer>
+</div>
+</body>
+</html>
