@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MalibuSync · Privacy Policy</title>
 <link rel="icon" type="image/png" href="/apps/malibusync/icon.png">
-<meta name="description" content="What the Mac App Store version of MalibuSync does with your data: local processing, an optional feedback form, optional LockitNetwork sign-in and optional model downloads.">
+<meta name="description" content="What the Mac App Store version of MalibuSync does with your data: local processing, an optional feedback form and optional LockitNetwork sign-in.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -39,8 +39,9 @@
     <h2>The short version</h2>
     <ul>
       <li>MalibuSync works on your Mac. Your video and audio files are never uploaded. The app has no media upload path.</li>
-      <li>The in-app feedback form sends data to us when you press Send. It sends more than your message: the list is below. If you switch on the developer diagnostics option, which is off by default, a diagnostics report is also sent automatically after Send to FCP.</li>
-      <li>Two further online features are optional and only start when you use them: signing in to LockitNetwork and downloading model files.</li>
+      <li>The in-app feedback form sends data to us when you press Send. It sends more than your message: the list is below. Nothing is sent automatically in the background.</li>
+      <li>One further online feature is optional and only starts when you use it: signing in to LockitNetwork.</li>
+      <li>The Mac App Store version has no diagnostics upload and no model downloads.</li>
       <li>There is no account, no tracking, no advertising and no analytics.</li>
     </ul>
     <h2>What the app does on your Mac</h2>
@@ -53,23 +54,17 @@
       <li>your email address, only if you typed one into the reply field,</li>
       <li>a screenshot of the app window, only if you switch that on,</li>
       <li>the app version and your macOS version,</li>
-      <li>a diagnostic summary: your Smart Audio and related app settings, how many sessions and presets are stored, whether an optional model is installed, and for the current session the full paths of the video and audio folders you have open, the number of video and audio files found, sync groups, matched and unmatched clips, and whether an ALE file is loaded.</li>
+      <li>a diagnostic summary: your Smart Audio and related app settings, how many sessions and presets are stored, whether an optional model file you installed yourself is present, and for the current session the full paths of the video and audio folders you have open, the number of video and audio files found, sync groups, matched and unmatched clips, and whether an ALE file is loaded.</li>
     </ul>
     <p>The form lists what it sends automatically before you press Send. No media files and no audio are ever uploaded by the feedback form. If you are offline when you press Send, the report is kept on your Mac and sent later.</p>
     <p>Like any internet request, the request carries your Mac's IP address to the server. We use this information only to read your message, answer you and find and fix faults. It is not used for tracking or advertising and it is not sold or shared for those purposes.</p>
     <p>The privacy manifest declares these data types as collected for App Functionality, linked to you: Email Address, Name, Other User Content and Other Diagnostic Data. It declares no tracking and no tracking domains.</p>
-    <h2>Developer diagnostics (off by default)</h2>
-    <p>The Diagnostics page, reachable through the Developer settings, has the option "Automatically save export diagnostics". It is off by default. If you switch it on:</p>
-    <ul>
-      <li>every FCPXML export is also saved as a local copy with a small manifest, and a snapshot of the original auto-match result is kept;</li>
-      <li>after Send to FCP the app sends a diagnostics report to the Malibu server (api.malibureview.app) automatically, without a further click, and the Send Diagnostics Ticket button does the same on request;</li>
-      <li>the feedback form also attaches the latest diagnostics files and says so.</li>
-    </ul>
-    <p>Such a report contains the exported FCPXML, which includes the full file paths of your video and audio files and your clip names, the manifest (counts and warnings), the snapshot of the auto-match result (clip file names, match status, sync offsets), your session name, the app and macOS versions, the settings summary and your macOS account name. Media files and audio are never part of it. Leave the option off for material you cannot share.</p>
+    <h2>No diagnostics upload</h2>
+    <p>The Mac App Store version never uploads your exported FCPXML files or any export diagnostics, and it does not save export diagnostics on your Mac. The only way data reaches us is the feedback form above, and only when you press Send.</p>
     <h2>LockitNetwork (optional)</h2>
     <p>If you choose Sign In with LockitNetwork in Settings, a login opens for your LockitNetwork account. When you then sync, the app sends the file names of your scanned clips to api.lockitnetwork.com to get scene and take data back, and asks Lockit for your account's email or login name to show which account is connected. This exchange is between your Mac and LockitNetwork (Pomfort), whose own privacy policy applies; we do not receive it. The login token is stored in the macOS Keychain on your Mac. Sign Out removes it.</p>
-    <h2>Model files (optional)</h2>
-    <p>In the Models tab of Settings you can download optional model files. The downloads come from huggingface.co, only when you ask for them, and carry your Mac's IP address to that host, whose own privacy policy applies. No files of yours are part of such a request.</p>
+    <h2>Model files</h2>
+    <p>The Mac App Store version does not download model files and has no Models tab in Settings. Optional model files for Developer Mode features can only be copied into the app's folder by you by hand; the app does not fetch them from the internet.</p>
     <h2>Purchase, updates and licenses</h2>
     <p>The Mac App Store version is a one-time purchase handled by Apple; we receive no payment details. It has no subscription and no in-app purchase. It contains no update code (updates come through the Mac App Store), no license or trial check and no sign-in to us.</p>
     <p>Studio Malibu also distributes a separate, directly downloaded version of MalibuSync outside the Mac App Store. It is not covered by this page; see our <a href="https://knuthake.de/datenschutz">general privacy policy</a>.</p>
@@ -79,7 +74,6 @@
     <ul>
       <li>Apple, for the App Store purchase. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
       <li>LockitNetwork (Pomfort), only if you sign in to it.</li>
-      <li>Hugging Face (huggingface.co), only if you download optional model files.</li>
       <li>MalibuSync contains no analytics, advertising, crash-reporting or tracking software from third parties.</li>
     </ul>
     <h2>Deleting your data</h2>
