@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SyncScript Pro · Support</title>
+<link rel="icon" type="image/png" href="/apps/syncscript-pro/icon.png">
+<meta name="description" content="Help for the Mac App Store version of SyncScript Pro: requirements, getting started, common problems and how to contact us.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/_shared/app-page.css">
+<style>
+:root{--accent:#FF8C42;--accent-ink:#1a0c02}
+.doc{max-width:72ch;overflow-wrap:anywhere;padding-block:24px 80px}
+.doc h1{font-size:clamp(2rem,3.4vw,2.6rem);margin:0 0 12px}
+.doc h2{font-size:1.35rem;margin:40px 0 10px;padding-top:26px;border-top:1px solid var(--line)}
+.doc p,.doc li{color:#C9CCD3;font-size:15.5px}
+.doc li+li{margin-top:6px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.doc .meta{font:400 12px var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/nav.js" defer></script>
+<div class="wrap">
+  <div class="pagebar">
+    <div class="pagebar-left">
+      <a class="back" href="/apps/syncscript-pro/">← SyncScript Pro</a>
+      <div class="brand"><img src="/apps/syncscript-pro/icon.png" alt="">SyncScript Pro <span style="color:var(--dim);font-weight:500">Support</span></div>
+    </div>
+  </div>
+
+  <article class="doc">
+    <h1>SyncScript Pro: Support</h1>
+    <p>Help for SyncScript Pro, which transcribes the clips of a Final Cut Pro Event on your Mac, matches the transcripts to your script and returns the result to Final Cut Pro as keywords.</p>
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:knuthake@me.com">knuthake@me.com</a>. The more you tell us, the faster we can help: the app version, your macOS version, what you did and what happened instead. A screenshot helps. You can also choose Send Feedback… in the Help menu; the <a href="/apps/syncscript-pro/privacy/">privacy policy</a> lists what it sends.</p>
+    <h2>Requirements</h2>
+    <ul>
+      <li>macOS 15 or later on an Apple silicon Mac.</li>
+      <li>Final Cut Pro, to use the result. Without it you can still save the FCPXML to disk.</li>
+      <li>Your script as a PDF with a text layer. Scanned PDFs are not read, the app has no text recognition.</li>
+      <li>An internet connection for the first transcription, which downloads the speech model (about 1.5 GB).</li>
+    </ul>
+    <h2>Getting started</h2>
+    <ul>
+      <li>In Final Cut Pro, export a single Event as FCPXML. Your clips must be sync clips and/or multicam clips.</li>
+      <li>In SyncScript Pro, drop the FCPXML on the Import tile and click Transcribe Clips. When the app asks for access to your media folder, grant it in the system panel.</li>
+      <li>Load your script PDF, pick the scenes you shot and run the matching.</li>
+      <li>Check the result on the timeline, then use Export to FCP or Save FCPXML to Disk.</li>
+    </ul>
+    <p>The full guide is on the <a href="/apps/syncscript-pro/help/">help page</a>.</p>
+    <h2>If something does not work</h2>
+    <ul>
+      <li><strong>No clips are found after importing the Event.</strong> The app finds no clips it can import. Sync your clips in Final Cut Pro first, export a single Event as FCPXML and drop that file. A whole library (.fcpbundle) cannot be imported.</li>
+      <li><strong>The run stops with "media file(s) unreachable".</strong> A disk with source files is probably not mounted. Mount it and click Transcribe Clips again; finished clips are not transcribed again.</li>
+      <li><strong>The speech model does not load.</strong> The first run needs an internet connection and enough free disk space for the download. Connect, free up space and click Transcribe Clips again.</li>
+      <li><strong>The script shows no lines after importing the PDF.</strong> Check that a scene is selected and that the PDF has a text layer. Use a PDF exported from your screenwriting software.</li>
+      <li><strong>Export to Final Cut Pro is greyed out.</strong> The command is available only on page 4, Keywords, after matching results exist.</li>
+      <li><strong>Send to FCP shows no error but nothing appears.</strong> Final Cut Pro asks which library to import into; complete that dialog. The keywords are on the clips of a new Event named like your source Event with " - SyncScript Pro" appended. Alternatively use Save FCPXML to Disk and import the file yourself.</li>
+    </ul>
+    <h2>More</h2>
+    <ul>
+      <li><a href="/apps/syncscript-pro/">SyncScript Pro product page</a></li>
+      <li><a href="/apps/syncscript-pro/help/">Help</a></li>
+      <li><a href="/apps/syncscript-pro/privacy/">Privacy policy</a></li>
+      <li><a href="https://knuthake.de/impressum">Legal notice</a></li>
+    </ul>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <span>SyncScript Pro · A Studio Malibu Berlin product</span>
+      <span><a href="https://knuthake.de/impressum">Legal Notice</a><a href="https://knuthake.de/datenschutz">Privacy Policy</a></span>
+    </div>
+    <p class="legal">© 2026 Studio Malibu / Knut Hake.</p>
+  </footer>
+</div>
+</body>
+</html>
