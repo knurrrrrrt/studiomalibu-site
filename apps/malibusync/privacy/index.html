@@ -39,7 +39,7 @@
     <h2>The short version</h2>
     <ul>
       <li>MalibuSync works on your Mac. Your video and audio files are never uploaded. The app has no media upload path.</li>
-      <li>The in-app feedback form is the one thing that sends data to us, and only when you press Send. It sends more than your message: the list is below.</li>
+      <li>The in-app feedback form sends data to us when you press Send. It sends more than your message: the list is below. If you switch on the developer diagnostics option, which is off by default, a diagnostics report is also sent automatically after Send to FCP.</li>
       <li>Two further online features are optional and only start when you use them: signing in to LockitNetwork and downloading model files.</li>
       <li>There is no account, no tracking, no advertising and no analytics.</li>
     </ul>
@@ -55,11 +55,17 @@
       <li>the app version and your macOS version,</li>
       <li>a diagnostic summary: your Smart Audio and related app settings, how many sessions and presets are stored, whether an optional model is installed, and for the current session the full paths of the video and audio folders you have open, the number of video and audio files found, sync groups, matched and unmatched clips, and whether an ALE file is loaded.</li>
     </ul>
-    <p>The form lists what it sends automatically before you press Send. No media files and no audio are ever uploaded. If you are offline when you press Send, the report is kept on your Mac and sent later.</p>
+    <p>The form lists what it sends automatically before you press Send. No media files and no audio are ever uploaded by the feedback form. If you are offline when you press Send, the report is kept on your Mac and sent later.</p>
     <p>Like any internet request, the request carries your Mac's IP address to the server. We use this information only to read your message, answer you and find and fix faults. It is not used for tracking or advertising and it is not sold or shared for those purposes.</p>
     <p>The privacy manifest declares these data types as collected for App Functionality, linked to you: Email Address, Name, Other User Content and Other Diagnostic Data. It declares no tracking and no tracking domains.</p>
     <h2>Developer diagnostics (off by default)</h2>
-    <p>The Diagnostics page, reachable through the Developer settings, has the option "Automatically save export diagnostics". It is off by default. If you switch it on, each FCPXML export is also saved as a local copy, and a report with those files can be attached to feedback. That FCPXML contains the full file paths of your video and audio files and your clip names. The feedback form tells you when such files are attached. Leave the option off for material you cannot share.</p>
+    <p>The Diagnostics page, reachable through the Developer settings, has the option "Automatically save export diagnostics". It is off by default. If you switch it on:</p>
+    <ul>
+      <li>every FCPXML export is also saved as a local copy with a small manifest, and a snapshot of the original auto-match result is kept;</li>
+      <li>after Send to FCP the app sends a diagnostics report to the Malibu server (api.malibureview.app) automatically, without a further click, and the Send Diagnostics Ticket button does the same on request;</li>
+      <li>the feedback form also attaches the latest diagnostics files and says so.</li>
+    </ul>
+    <p>Such a report contains the exported FCPXML, which includes the full file paths of your video and audio files and your clip names, the manifest (counts and warnings), the snapshot of the auto-match result (clip file names, match status, sync offsets), your session name, the app and macOS versions, the settings summary and your macOS account name. Media files and audio are never part of it. Leave the option off for material you cannot share.</p>
     <h2>LockitNetwork (optional)</h2>
     <p>If you choose Sign In with LockitNetwork in Settings, a login opens for your LockitNetwork account. When you then sync, the app sends the file names of your scanned clips to api.lockitnetwork.com to get scene and take data back, and asks Lockit for your account's email or login name to show which account is connected. This exchange is between your Mac and LockitNetwork (Pomfort), whose own privacy policy applies; we do not receive it. The login token is stored in the macOS Keychain on your Mac. Sign Out removes it.</p>
     <h2>Model files (optional)</h2>

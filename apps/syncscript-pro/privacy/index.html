@@ -47,7 +47,7 @@
     <p>You load a Final Cut Pro Event (as FCPXML) and a script (PDF). SyncScript Pro extracts the audio of your clips, transcribes it, matches the transcript to the dialogue lines of your script and writes keywords back to Final Cut Pro as FCPXML. All of this happens on your Mac. The app runs in the macOS sandbox and reads only the files and folders you choose; it remembers that access with app-scoped bookmarks.</p>
     <h2>Speech model download</h2>
     <p>The first transcription downloads the speech model (about 1.5 GB). This needs an internet connection. The download comes from huggingface.co; like any internet request it carries your Mac's IP address to that host, and the host's own privacy policy applies. No footage, script or transcript is part of this request.</p>
-    <p>If you choose Apple's speech engine in the app, macOS may download language assets for it from Apple and asks for the speech recognition permission. Both are handled by macOS, not by us.</p>
+    <p>If you choose Apple's speech engine in the app, macOS may download language assets for it from Apple. That is handled by macOS, not by us.</p>
     <h2>Optional local language model (Ollama)</h2>
     <p>In Settings you can switch on AI-assisted match checks that use a language model running on your own Mac (Ollama, reached at localhost:11434). It is off by default. The app talks only to your own Mac for this; nothing is sent to us or to the internet. You install and run Ollama yourself.</p>
     <h2>The feedback form</h2>
