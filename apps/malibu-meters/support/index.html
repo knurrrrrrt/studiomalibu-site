@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malibu Meter · Support</title>
+<link rel="icon" type="image/png" href="/apps/malibu-meter/icon.png">
+<meta name="description" content="Help for the Mac App Store version of Malibu Meter: requirements, getting started, common problems and how to contact us.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/_shared/app-page.css">
+<style>
+:root{--accent:#34C759;--accent-ink:#04140a}
+.doc{max-width:72ch;overflow-wrap:anywhere;padding-block:24px 80px}
+.doc h1{font-size:clamp(2rem,3.4vw,2.6rem);margin:0 0 12px}
+.doc h2{font-size:1.35rem;margin:40px 0 10px;padding-top:26px;border-top:1px solid var(--line)}
+.doc p,.doc li{color:#C9CCD3;font-size:15.5px}
+.doc li+li{margin-top:6px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.doc .meta{font:400 12px var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/nav.js" defer></script>
+<div class="wrap">
+  <div class="pagebar">
+    <div class="pagebar-left">
+      <a class="back" href="/apps/malibu-meter/">← Malibu Meter</a>
+      <div class="brand"><img src="/apps/malibu-meter/icon.png" alt="">Malibu Meter <span style="color:var(--dim);font-weight:500">Support</span></div>
+    </div>
+  </div>
+
+  <article class="doc">
+    <h1>Malibu Meter: Support</h1>
+    <p>Help for Malibu Meter, the loudness and level meter for macOS.</p>
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:knuthake@me.com">knuthake@me.com</a>. The more you tell us, the faster we can help: the app version (in the app's About window), your macOS version, what you did and what happened instead. A screenshot helps.</p>
+    <h2>Requirements</h2>
+    <ul>
+      <li>macOS 14.0 or later. App mode needs macOS 14.4 or later.</li>
+      <li>macOS asks for permission before the app can use the microphone, capture app audio or record the screen (Screen Audio).</li>
+    </ul>
+    <h2>Getting started</h2>
+    <ul>
+      <li>Start audio in another app. Right-click the meter window, choose Settings, then the Input tab, and pick a source: Device (System Default or any input device), App (Select Process…) or Screen Audio.</li>
+      <li>Press Command Shift L to show the LUFS meter (momentary, short-term, integrated, loudness range, true peak). Pick a loudness target under Standard.</li>
+      <li>To see the meters move without outside audio, switch on Test Signal on the Level Meter tab.</li>
+      <li>File > Export Test Tones… writes five WAV files (30 seconds, 997 Hz, 0 to -30 dBFS) to a folder you choose.</li>
+    </ul>
+    <h2>If something does not work</h2>
+    <ul>
+      <li><strong>The meters stay at silence.</strong> Without a selected source the meter stays at silence. Choose a source on the Input tab.</li>
+      <li><strong>No signal from an app or device.</strong> Check that macOS has granted the matching permission in System Settings, Privacy &amp; Security. Permissions are requested only when you choose the matching source.</li>
+      <li><strong>App mode is missing.</strong> It needs macOS 14.4 or later.</li>
+      <li><strong>A target shows as not passed.</strong> A result counts as passed only when integrated loudness is in range and true peak is at or below the target's limit.</li>
+    </ul>
+    <h2>More</h2>
+    <ul>
+      <li><a href="/apps/malibu-meter/">Malibu Meter product page</a></li>
+      <li><a href="/apps/malibu-meters/privacy/">Privacy policy</a></li>
+      <li><a href="https://knuthake.de/impressum">Legal notice</a></li>
+    </ul>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <span>Malibu Meter · A Studio Malibu Berlin product</span>
+      <span><a href="https://knuthake.de/impressum">Legal Notice</a><a href="https://knuthake.de/datenschutz">Privacy Policy</a></span>
+    </div>
+    <p class="legal">© 2026 Studio Malibu / Knut Hake.</p>
+  </footer>
+</div>
+</body>
+</html>
