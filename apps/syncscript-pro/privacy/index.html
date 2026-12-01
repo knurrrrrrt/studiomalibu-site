@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SyncScript Pro · Privacy Policy</title>
+<link rel="icon" type="image/png" href="/apps/syncscript-pro/icon.png">
+<meta name="description" content="What the Mac App Store version of SyncScript Pro does with your data: local processing, the one-time speech model download and an optional feedback form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/_shared/app-page.css">
+<style>
+:root{--accent:#FF8C42;--accent-ink:#1a0c02}
+.doc{max-width:72ch;overflow-wrap:anywhere;padding-block:24px 80px}
+.doc h1{font-size:clamp(2rem,3.4vw,2.6rem);margin:0 0 12px}
+.doc h2{font-size:1.35rem;margin:40px 0 10px;padding-top:26px;border-top:1px solid var(--line)}
+.doc p,.doc li{color:#C9CCD3;font-size:15.5px}
+.doc li+li{margin-top:6px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.doc .meta{font:400 12px var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/nav.js" defer></script>
+<div class="wrap">
+  <div class="pagebar">
+    <div class="pagebar-left">
+      <a class="back" href="/apps/syncscript-pro/">← SyncScript Pro</a>
+      <div class="brand"><img src="/apps/syncscript-pro/icon.png" alt="">SyncScript Pro <span style="color:var(--dim);font-weight:500">Privacy</span></div>
+    </div>
+  </div>
+
+  <article class="doc">
+    <h1>SyncScript Pro: Privacy Policy</h1>
+    <p class="meta">Mac App Store version · Last updated: 1 December 2026</p>
+    <p>This page describes what the Mac App Store version of SyncScript Pro does with your data. SyncScript Pro is made by Studio Malibu / Knut Hake, Berlin.</p>
+    <h2>The short version</h2>
+    <ul>
+      <li>Transcription and matching run on your Mac. Your footage, audio, script and transcripts are not uploaded.</li>
+      <li>The app does go online in three cases: the one-time download of the speech model, the optional in-app feedback form (only when you press Send), and, if you choose Apple's speech engine, language assets that macOS downloads from Apple.</li>
+      <li>The feedback form sends more than your message: it also sends a short technical summary and, if you enter one, your email address. The list is below.</li>
+      <li>There is no account, no tracking, no advertising and no analytics.</li>
+    </ul>
+    <h2>What the app does on your Mac</h2>
+    <p>You load a Final Cut Pro Event (as FCPXML) and a script (PDF). SyncScript Pro extracts the audio of your clips, transcribes it, matches the transcript to the dialogue lines of your script and writes keywords back to Final Cut Pro as FCPXML. All of this happens on your Mac. The app runs in the macOS sandbox and reads only the files and folders you choose; it remembers that access with app-scoped bookmarks.</p>
+    <h2>Speech model download</h2>
+    <p>The first transcription downloads the speech model (about 1.5 GB). This needs an internet connection. The download comes from huggingface.co; like any internet request it carries your Mac's IP address to that host, and the host's own privacy policy applies. No footage, script or transcript is part of this request.</p>
+    <p>If you choose Apple's speech engine in the app, macOS may download language assets for it from Apple and asks for the speech recognition permission. Both are handled by macOS, not by us.</p>
+    <h2>Optional local language model (Ollama)</h2>
+    <p>In Settings you can switch on AI-assisted match checks that use a language model running on your own Mac (Ollama, reached at localhost:11434). It is off by default. The app talks only to your own Mac for this; nothing is sent to us or to the internet. You install and run Ollama yourself.</p>
+    <h2>The feedback form</h2>
+    <p>Choose <strong>Send Feedback…</strong> in the Help menu to write to us. Nothing is sent until you press Send. Then the app sends, over an encrypted HTTPS connection to the Malibu server (api.malibureview.app):</p>
+    <ul>
+      <li>the answers you wrote and the severity you picked,</li>
+      <li>your email address, only if you typed one into the form so we can reply,</li>
+      <li>a screenshot of the app window, only if you switch that on,</li>
+      <li>the app version and your macOS version,</li>
+      <li>a short technical summary: the current step in the app, the number of keywords, captions, match results and transcript segments, the transcription engine, whether the local language model is on and which model, the file names (not the folder paths) of the audio and video you loaded, the scene numbers you selected, and the session ID.</li>
+    </ul>
+    <p>In the Mac App Store version the sender name is the fixed text "App Store user"; your macOS account name is not sent. The summary never contains the text of your script or your transcripts. If you are offline when you press Send, the report is kept on your Mac and sent later.</p>
+    <p>Like any internet request, the request carries your Mac's IP address to the server. We use this information only to read your message, answer you and find and fix faults. It is not used for tracking or advertising and it is not sold or shared for those purposes.</p>
+    <p>The privacy manifest declares these data types as collected for App Functionality, linked to you: Email Address, Customer Support and Other Diagnostic Data. It declares no tracking and no tracking domains.</p>
+    <p>The diagnostics upload that exists in the directly distributed version (script and match snapshots, exported FCPXML) is not part of the Mac App Store version.</p>
+    <h2>Purchase, updates and licenses</h2>
+    <p>The Mac App Store version is a one-time purchase handled by Apple; we receive no payment details. It has no subscription and no in-app purchase. It contains no update code (updates come through the Mac App Store), no license or trial check and no sign-in.</p>
+    <p>Studio Malibu also distributes a separate, directly downloaded version of SyncScript Pro outside the Mac App Store. It is not covered by this page; see our <a href="https://knuthake.de/datenschutz">general privacy policy</a>.</p>
+    <h2>Hosting</h2>
+    <p>The Malibu server that receives feedback is our own server, hosted by Hetzner. The same server hosts the backend of our other apps (see our <a href="https://knuthake.de/datenschutz">general privacy policy</a>).</p>
+    <h2>Third parties</h2>
+    <ul>
+      <li>Apple, for the App Store purchase and, if you choose Apple's speech engine, for speech recognition assets. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+      <li>Hugging Face (huggingface.co), as the host of the speech model download.</li>
+      <li>SyncScript Pro contains no analytics, advertising, crash-reporting or tracking software from third parties.</li>
+    </ul>
+    <h2>Deleting your data</h2>
+    <p>Everything the app keeps on your Mac is removed when you delete the app and its container. If you sent feedback and want it deleted from our server, write to <a href="mailto:knuthake@me.com">knuthake@me.com</a> and name the email address or the approximate time you used; we will delete it on request.</p>
+    <h2>Who is responsible</h2>
+    <p>Data controller: Knut Hake, Stargarder Str. 55a, 10437 Berlin, Germany, <a href="mailto:knuthake@me.com">knuthake@me.com</a> (Studio Malibu Berlin). The same controller is named in our <a href="https://knuthake.de/datenschutz">general privacy policy</a> and <a href="https://knuthake.de/impressum">legal notice</a>.</p>
+    <h2>Your rights</h2>
+    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing and data portability concerning the personal data we hold about you, and the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>To exercise these rights, write to <a href="mailto:knuthake@me.com">knuthake@me.com</a>.</p>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:knuthake@me.com">knuthake@me.com</a>. Legal notice: <a href="https://knuthake.de/impressum">knuthake.de/impressum</a>.</p>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <span>SyncScript Pro · A Studio Malibu Berlin product</span>
+      <span><a href="https://knuthake.de/impressum">Legal Notice</a><a href="https://knuthake.de/datenschutz">Privacy Policy</a></span>
+    </div>
+    <p class="legal">© 2026 Studio Malibu / Knut Hake.</p>
+  </footer>
+</div>
+</body>
+</html>

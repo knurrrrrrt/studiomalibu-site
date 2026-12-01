@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MalibuSync · Support</title>
+<link rel="icon" type="image/png" href="/apps/malibusync/icon.png">
+<meta name="description" content="Help for the Mac App Store version of MalibuSync: requirements, getting started, common problems and how to contact us.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/_shared/app-page.css">
+<style>
+:root{--accent:#3D8BFF;--accent-ink:#04101f}
+.doc{max-width:72ch;overflow-wrap:anywhere;padding-block:24px 80px}
+.doc h1{font-size:clamp(2rem,3.4vw,2.6rem);margin:0 0 12px}
+.doc h2{font-size:1.35rem;margin:40px 0 10px;padding-top:26px;border-top:1px solid var(--line)}
+.doc p,.doc li{color:#C9CCD3;font-size:15.5px}
+.doc li+li{margin-top:6px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.doc .meta{font:400 12px var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/nav.js" defer></script>
+<div class="wrap">
+  <div class="pagebar">
+    <div class="pagebar-left">
+      <a class="back" href="/apps/malibusync/">← MalibuSync</a>
+      <div class="brand"><img src="/apps/malibusync/icon.png" alt="">MalibuSync <span style="color:var(--dim);font-weight:500">Support</span></div>
+    </div>
+  </div>
+
+  <article class="doc">
+    <h1>MalibuSync: Support</h1>
+    <p>Help for MalibuSync, which pairs camera and sound files by timecode, lets you check and lock each sync and exports one FCPXML for Final Cut Pro.</p>
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:knuthake@me.com">knuthake@me.com</a>. The more you tell us, the faster we can help: the app version, your macOS version, what you did and what happened instead. A screenshot helps. You can also choose Send Feedback… in the Help menu; the <a href="/apps/malibusync/privacy/">privacy policy</a> lists what it sends.</p>
+    <h2>Requirements</h2>
+    <ul>
+      <li>macOS 14 or later.</li>
+      <li>Final Cut Pro, to import the exported FCPXML. Everything else works without it.</li>
+      <li>Timecode is read from MOV, MP4 and M4V picture files and from WAV and BWF sound files.</li>
+    </ul>
+    <h2>Getting started</h2>
+    <ul>
+      <li>Drop the folder of your shoot day onto the drop zone, or drop picture and sound separately onto Drop Video Folder or File and Drop Audio Folder or File.</li>
+      <li>Click Scan &amp; Match. MalibuSync pairs picture with sound by timecode overlap.</li>
+      <li>Check each clip in Sync Check. Press ⌘L to lock a sync that is right.</li>
+      <li>Export FCPXML and open it in Final Cut Pro.</li>
+    </ul>
+    <p>The full guide is on the <a href="/apps/malibusync/help/">help page</a>.</p>
+    <h2>If something does not work</h2>
+    <ul>
+      <li><strong>The export buttons are unavailable.</strong> Match your files first, or wait until the Smart Audio analysis has finished. The buttons unlock by themselves.</li>
+      <li><strong>An ALE or CSV file matched few or no clips.</strong> By default a row is paired with a clip by filename. If the file names reels or tapes, open Settings, Metadata, ALE Matching, set Match by to Column value, enter the column (for example Tape) and import the file again.</li>
+      <li><strong>Sync Lockit is unavailable.</strong> You are not signed in to LockitNetwork, no Lockit project is assigned to the session's folder, or a Lockit sync is running. Sign in under Settings, Metadata and assign the project under Settings, Project.</li>
+      <li><strong>Clips from MXF, BRAW or AIFF files are not matched by timecode.</strong> Timecode is read only from the formats listed above.</li>
+      <li><strong>A slow motion clip has no sound.</strong> For a clip whose sensor frame rate differs from the project rate, the sound found by timecode is not used by default. In the clip's Offspeed section choose Clap or Manual for the audio.</li>
+      <li><strong>Reset Session… says nothing was changed.</strong> The session's media folders cannot be reached, for example because a drive is unmounted. Reconnect the drive and try again.</li>
+    </ul>
+    <h2>More</h2>
+    <ul>
+      <li><a href="/apps/malibusync/">MalibuSync product page</a></li>
+      <li><a href="/apps/malibusync/help/">Help</a></li>
+      <li><a href="/apps/malibusync/privacy/">Privacy policy</a></li>
+      <li><a href="https://knuthake.de/impressum">Legal notice</a></li>
+    </ul>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <span>MalibuSync · A Studio Malibu Berlin product</span>
+      <span><a href="https://knuthake.de/impressum">Legal Notice</a><a href="https://knuthake.de/datenschutz">Privacy Policy</a></span>
+    </div>
+    <p class="legal">© 2026 Studio Malibu / Knut Hake.</p>
+  </footer>
+</div>
+</body>
+</html>
